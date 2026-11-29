@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-11-28T22:20:19+11:00",
+  "generated_at": "2026-11-29T20:46:20+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-11-29",
+      "selections": [
+        {
+          "event": "Hobart (TAS) – Race 7, Rotary Glenorchy Plate (C1) (2200m)",
+          "start_time_aedt": "15:45",
+          "selection": "Stollaway Ned (#4, barrier 9, Craig Newitt)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-11-29T20:46:11+11:00"
+          }
+        },
+        {
+          "event": "Hobart (TAS) – Race 10, Young Group (Bm60) (1600m)",
+          "start_time_aedt": "17:24",
+          "selection": "Kion's Kingdom (#2, barrier 3, Sam Kennedy)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-11-29T20:46:16+11:00"
+          }
+        },
+        {
+          "event": "Bunbury (WA) – Race 6, Swan Draught Hcp (C1) (1000m)",
+          "start_time_aedt": "19:25",
+          "selection": "Rolling Commander (#3, barrier 2, Jefferson Tsang)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-11-29T20:46:20+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "selections": [
