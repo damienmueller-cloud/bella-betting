@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-01T20:45:40+11:00",
+  "generated_at": "2026-12-01T22:25:47+11:00",
   "days": [
+    {
+      "date": "2026-12-02",
+      "racing_selections": 3,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Launceston (TAS)"
+      ],
+      "generated_at": "2026-12-01T21:25:44+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 3
+    },
     {
       "date": "2026-12-01",
       "racing_selections": 1,
@@ -443,20 +456,6 @@
       "results_recorded": 15,
       "top_rated": 0,
       "best_of_day": 15
-    },
-    {
-      "date": "2026-11-02",
-      "racing_selections": 2,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Ballina (NSW)",
-        "Corowa (NSW)"
-      ],
-      "generated_at": "2026-11-02T09:40:00+11:00",
-      "results_recorded": 2,
-      "top_rated": 0,
-      "best_of_day": 2
     }
   ]
 }
