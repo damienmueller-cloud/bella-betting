@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:24:08+11:00",
+  "generated_at": "2026-12-03T08:22:11+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
     {
@@ -13,6 +13,28 @@
           "result": {
             "outcome": "lost",
             "recorded_at": "2026-12-02T20:49:29+11:00"
+          }
+        },
+        {
+          "event": "Launceston (TAS) – Race 6, Mike Weaver (Bm72) (1220m)",
+          "start_time_aedt": "21:00",
+          "selection": "Lady Galadriel (#6, barrier 2, Erica Byrne Burke)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-03T08:22:07+11:00",
+            "settled_odds": 3.5
+          }
+        },
+        {
+          "event": "Launceston (TAS) – Race 8, Incitec Pivot Hcp (C2) (1220m)",
+          "start_time_aedt": "22:00",
+          "selection": "Vortistar (#1, barrier 4, Erica Byrne Burke)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-03T08:22:11+11:00",
+            "settled_odds": 2.25
           }
         }
       ]
