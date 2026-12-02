@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-01T22:25:47+11:00",
+  "generated_at": "2026-12-02T20:49:29+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-02",
+      "selections": [
+        {
+          "event": "Launceston (TAS) – Race 3, Yolla Co-Op Hcp (C1) (1420m)",
+          "start_time_aedt": "19:10",
+          "selection": "Khaleesi's Dream (#7, barrier 4, Erica Byrne Burke)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-02T20:49:29+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "selections": [
