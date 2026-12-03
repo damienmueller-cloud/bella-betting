@@ -1,7 +1,44 @@
 {
-  "generated_at": "2026-12-03T08:22:11+11:00",
+  "generated_at": "2026-12-03T20:42:52+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-03",
+      "selections": [
+        {
+          "event": "Albany (WA) – Race 1, Wellington & Reeves (Bm58+) (1920m)",
+          "start_time_aedt": "16:42",
+          "selection": "Kidding Me (#2, barrier 5, Natasha Faithfull)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-03T20:42:44+11:00"
+          }
+        },
+        {
+          "event": "Townsville (QLD) – Race 4, Life Members Race Day 30 Jan 2027 (Bm65) (1000m)",
+          "start_time_aedt": "16:57",
+          "selection": "Hot Cocoa (#8, barrier 9, Ashley Butler)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-03T20:42:48+11:00",
+            "settled_odds": 1.6
+          }
+        },
+        {
+          "event": "Geelong (VIC) – Race 5, Geelong and Coastal Hire (Bm62) (1521m)",
+          "start_time_aedt": "17:30",
+          "selection": "Nothin' Wong Here (#6, barrier 3, Billy Egan)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-03T20:42:52+11:00",
+            "settled_odds": 3.0
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "selections": [
