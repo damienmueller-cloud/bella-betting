@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-03T20:42:52+11:00",
+  "generated_at": "2026-12-03T22:20:19+11:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "racing_selections": 3,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Cranbourne (VIC)",
+        "Esperance (WA)"
+      ],
+      "generated_at": "2026-12-03T21:20:14+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 3
+    },
     {
       "date": "2026-12-03",
       "racing_selections": 3,
@@ -440,21 +454,6 @@
       "results_recorded": 10,
       "top_rated": 2,
       "best_of_day": 8
-    },
-    {
-      "date": "2026-11-04",
-      "racing_selections": 9,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Coffs Harbour (NSW)",
-        "Kyneton (VIC)",
-        "Port Lincoln (SA)"
-      ],
-      "generated_at": "2026-11-04T08:32+10:00",
-      "results_recorded": 9,
-      "top_rated": 0,
-      "best_of_day": 9
     }
   ]
 }
