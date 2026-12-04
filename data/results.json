@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-03T22:20:19+11:00",
+  "generated_at": "2026-12-04T20:43:10+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-04",
+      "selections": [
+        {
+          "event": "Esperance (WA) – Race 5, Cropline Group Hcp (C2) (1400m)",
+          "start_time_aedt": "19:49",
+          "selection": "Highland Jeuney (#2, barrier 2, Jason Li)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "scratched",
+            "recorded_at": "2026-12-04T20:43:04+11:00"
+          }
+        },
+        {
+          "event": "Cranbourne (VIC) – Race 5, AWM Pakenham (Bm66) (1000m)",
+          "start_time_aedt": "20:15",
+          "selection": "Chandler (#4, barrier 1, Billy Egan)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-04T20:43:10+11:00",
+            "settled_odds": 1.95
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "selections": [
