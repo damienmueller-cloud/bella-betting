@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-04T22:28:03+11:00",
+  "generated_at": "2026-12-05T20:46:58+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-05",
+      "selections": [
+        {
+          "event": "Ascot (WA) – Race 3, Parliamentarians’ Cup (Bm66+) (2200m)",
+          "start_time_aedt": "16:11",
+          "selection": "Pincer Movement (#6, barrier 10, William Pike)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-05T20:46:57+11:00",
+            "settled_odds": 2.3
+          }
+        },
+        {
+          "event": "Toowoomba (QLD) – Race 2, Carpet One Toowoomba (Bm70) (1000m)",
+          "start_time_aedt": "18:20",
+          "selection": "Kirksville (#4, barrier 2, Leslie Tilley)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-05T20:46:58+11:00",
+            "settled_odds": 2.2
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "selections": [
@@ -24,6 +51,16 @@
             "outcome": "won",
             "recorded_at": "2026-12-04T20:43:10+11:00",
             "settled_odds": 1.95
+          }
+        },
+        {
+          "event": "Cranbourne (VIC) – Race 7, Hygain Edge (Bm66) (1600m)",
+          "start_time_aedt": "21:15",
+          "selection": "Rainsun (#4, barrier 6, Lachlan Neindorf)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-05T20:46:55+11:00"
           }
         }
       ]

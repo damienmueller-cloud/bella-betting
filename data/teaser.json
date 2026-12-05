@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:28:03+11:00",
+  "generated_at": "2026-12-05T20:46:58+11:00",
   "days": [
     {
       "date": "2026-12-05",
@@ -11,7 +11,7 @@
         "Toowoomba (QLD)"
       ],
       "generated_at": "2026-12-04T21:27:55+10:00",
-      "results_recorded": 0,
+      "results_recorded": 2,
       "top_rated": 0,
       "best_of_day": 3
     },
@@ -25,7 +25,7 @@
         "Esperance (WA)"
       ],
       "generated_at": "2026-12-03T21:20:14+10:00",
-      "results_recorded": 2,
+      "results_recorded": 3,
       "top_rated": 0,
       "best_of_day": 3
     },
