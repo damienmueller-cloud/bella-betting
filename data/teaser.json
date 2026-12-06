@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-06T20:47:34+11:00",
+  "generated_at": "2026-12-06T22:18:16+11:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "racing_selections": 1,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Tuncurry (NSW)"
+      ],
+      "generated_at": "2026-12-06T21:18:11+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 1
+    },
     {
       "date": "2026-12-06",
       "racing_selections": 1,
@@ -431,24 +444,6 @@
       "results_recorded": 3,
       "top_rated": 1,
       "best_of_day": 2
-    },
-    {
-      "date": "2026-11-07",
-      "racing_selections": 9,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Ascot (WA)",
-        "Eagle Farm (QLD)",
-        "Goulburn (NSW)",
-        "Hawkesbury (NSW)",
-        "Morphettville Parks (SA)",
-        "Rosehill (NSW)"
-      ],
-      "generated_at": "2026-11-07T07:15+10:00",
-      "results_recorded": 9,
-      "top_rated": 3,
-      "best_of_day": 6
     }
   ]
 }
