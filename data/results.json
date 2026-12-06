@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-05T22:18:37+11:00",
+  "generated_at": "2026-12-06T20:47:34+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-06",
+      "selections": [
+        {
+          "event": "Hawkesbury (NSW) – Race 3, Pioneer Services Hcp (C1) (1300m)",
+          "start_time_aedt": "12:15",
+          "selection": "Movie Night (#6, barrier 8, Zac Lloyd)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-06T20:47:34+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "selections": [
