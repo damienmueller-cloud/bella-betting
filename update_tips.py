@@ -36,8 +36,9 @@ SITE = Path(__file__).resolve().parent
 # Applied on every card publish (night-before and morning routines both call copy_card).
 if str(SITE.parent) not in sys.path:
     sys.path.insert(0, str(SITE.parent))
-from method_v3_rules import apply_each_way_rule, apply_multi_leg_rule
-# Method V4 (Damien, 27 Nov 2026): filter applied first on publish runs from 28 Nov 00:00 Sydney (see method_v4_rules.py).
+from method_v3_rules import apply_each_way_rule, apply_multi_leg_rule, METHOD_VERSION_V3, V3_RESTART_DATE, v3_selection_warnings
+# Method V4 (28 Nov - 7 Dec 2026) is OFF since 7 Dec: v4_active() is False unless env BELLA_METHOD=v4 (see method_v4_rules.py).
+# Cards dated 8 Dec 2026 or later are stamped 'Method V3 (restarted 8 Dec 2026)'.
 from method_v4_rules import apply_v4_filter, v4_active, strip_hidden
 SITE_TIPS = SITE.parent / "cards"          # PRIVATE (vault, not in the public repo)
 SITE_DATA = SITE / "data"                   # public: teaser.json + results.json
@@ -246,7 +247,13 @@ def copy_card(arg):
         print(f"Method V4: {len(data['selections'])} tip(s) kept" + (" - NO BETS TODAY" if not data["selections"] else ""))
         v4_changed = json.dumps(data, sort_keys=True) != before
     else:
-        print("Method V3 card (V4 starts 28 Nov 2026 00:00 Sydney)")
+        print("Method V3 card (V4 is switched off; BELLA_METHOD=v4 turns it back on)")
+        if str(data.get("date", "")) >= V3_RESTART_DATE and data.get("method_version") != METHOD_VERSION_V3:
+            data["method_version"] = METHOD_VERSION_V3
+            v4_changed = True  # persist the stamp to tips/<date>.json
+        for sel in data.get("selections") or []:
+            for w in v3_selection_warnings(sel):
+                print(f"Method V3 check (warning only) {sel.get('horse')}: {w}")
     ew_fixed = apply_each_way_rule(data)
     multi_reason = apply_multi_leg_rule(data)
     if v4_changed and not (ew_fixed or multi_reason):
