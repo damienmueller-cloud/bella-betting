@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-07T22:20:03+11:00",
+  "generated_at": "2026-12-08T20:49:12+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-08",
+      "selections": [
+        {
+          "event": "Newcastle (NSW) – Race 1, Newcastle Car & Truck Rental Plate (C1) (2100m)",
+          "start_time_aedt": "13:50",
+          "selection": "Eternal Torment (#1, barrier 1, Sam Clipperton)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-08T20:49:01+11:00"
+          }
+        },
+        {
+          "event": "Newcastle (NSW) – Race 3, Davali Thoroughbreds Mdn Plate (1150m)",
+          "start_time_aedt": "15:05",
+          "selection": "Northern Alliance (#8, barrier 1, Sam Clipperton)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-08T20:49:07+11:00"
+          }
+        },
+        {
+          "event": "Cairns (QLD) – Race 6, Buy Your Cairns Jockey Club Membership Now (Bm70) (1250m)",
+          "start_time_aedt": "17:40",
+          "selection": "Vincentvangee (#8, barrier 2, Ivo Fry)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-08T20:49:12+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "selections": [
