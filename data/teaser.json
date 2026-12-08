@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-08T20:49:12+11:00",
+  "generated_at": "2026-12-08T22:22:28+11:00",
   "days": [
+    {
+      "date": "2026-12-09",
+      "racing_selections": 4,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Launceston (TAS)",
+        "Sandown Lakeside (VIC)",
+        "Wyong (NSW)"
+      ],
+      "generated_at": "2026-12-08T21:22:19+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 4
+    },
     {
       "date": "2026-12-08",
       "racing_selections": 3,
@@ -428,20 +443,6 @@
       "results_recorded": 5,
       "top_rated": 0,
       "best_of_day": 5
-    },
-    {
-      "date": "2026-11-09",
-      "racing_selections": 2,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Hamilton (VIC)",
-        "Lismore (NSW)"
-      ],
-      "generated_at": "2026-11-08T21:16:46+10:00",
-      "results_recorded": 2,
-      "top_rated": 0,
-      "best_of_day": 2
     }
   ]
 }
