@@ -1,7 +1,54 @@
 {
-  "generated_at": "2026-12-08T22:22:28+11:00",
+  "generated_at": "2026-12-09T20:51:16+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-09",
+      "selections": [
+        {
+          "event": "Wyong (NSW) – Race 2, The Mercure Kooindah Waters Connections Cup Provincial (Bm68) (1200m)",
+          "start_time_aedt": "14:20",
+          "selection": "Stellaa Lass (#7, barrier 5, Sam Clipperton)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-09T20:51:03+11:00",
+            "settled_odds": 2.4
+          }
+        },
+        {
+          "event": "Sandown Lakeside (VIC) – Race 3, Sportsbet Fast Form (Bm66) (1600m)",
+          "start_time_aedt": "16:15",
+          "selection": "Dame Of Dubai (#3, barrier 3, Linda Meech)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-09T20:51:08+11:00"
+          }
+        },
+        {
+          "event": "Sandown Lakeside (VIC) – Race 7, Sportsbet More Places (Bm66) (1200m)",
+          "start_time_aedt": "18:30",
+          "selection": "Jackpot Park (#2, barrier 5, Billy Egan)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-09T20:51:12+11:00"
+          }
+        },
+        {
+          "event": "Launceston (TAS) – Race 5, Cressy Chaff Cutters Longford Cup New Years Day (Bm70) (1100m)",
+          "start_time_aedt": "19:40",
+          "selection": "Geegees Missile (#4, barrier 4, Anthony Darmanin)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-09T20:51:16+11:00",
+            "settled_odds": 4.2
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "selections": [
