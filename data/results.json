@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-10T08:20:17+11:00",
+  "generated_at": "2026-12-12T20:41:21+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-10",
+      "selections": [
+        {
+          "event": "Illawarra Grange (NSW) – Race 5, Gerringong Bowling Club Hcp (C1) (1150m)",
+          "start_time_aedt": "16:10",
+          "selection": "Zourrific (#2, barrier 2, Kerrin McEvoy)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-12T20:41:21+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "selections": [
