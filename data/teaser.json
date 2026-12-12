@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-12T20:41:21+11:00",
+  "generated_at": "2026-12-12T22:21:02+11:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "racing_selections": 5,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Geraldton (WA)",
+        "Nowra (NSW)",
+        "Sunshine Coast (QLD)"
+      ],
+      "generated_at": "2026-12-12T21:20:58+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 5
+    },
     {
       "date": "2026-12-10",
       "racing_selections": 1,
@@ -427,21 +442,6 @@
       "results_recorded": 3,
       "top_rated": 0,
       "best_of_day": 3
-    },
-    {
-      "date": "2026-11-11",
-      "racing_selections": 4,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Ballarat (VIC)",
-        "Launceston (TAS)",
-        "Warwick Farm (NSW)"
-      ],
-      "generated_at": "2026-11-10T21:21:22+10:00",
-      "results_recorded": 4,
-      "top_rated": 0,
-      "best_of_day": 4
     }
   ]
 }
