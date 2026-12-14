@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-14T20:45:38+11:00",
+  "generated_at": "2026-12-14T22:19:26+11:00",
   "days": [
+    {
+      "date": "2026-12-15",
+      "racing_selections": 2,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Scone (NSW)",
+        "Terang (VIC)"
+      ],
+      "generated_at": "2026-12-14T21:19:22+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 2
+    },
     {
       "date": "2026-12-14",
       "racing_selections": 2,
@@ -425,22 +439,6 @@
       "results_recorded": 8,
       "top_rated": 0,
       "best_of_day": 8
-    },
-    {
-      "date": "2026-11-13",
-      "racing_selections": 6,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Albany (WA)",
-        "Ballina (NSW)",
-        "Rockhampton (QLD)",
-        "Sunshine Coast (QLD)"
-      ],
-      "generated_at": "2026-11-12T21:21:41+10:00",
-      "results_recorded": 4,
-      "top_rated": 0,
-      "best_of_day": 6
     }
   ]
 }
