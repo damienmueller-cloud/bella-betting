@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-14T08:25:42+11:00",
+  "generated_at": "2026-12-14T20:45:38+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-14",
+      "selections": [
+        {
+          "event": "Armidale (NSW) – Race 4, Donations For The NJT Country Boosted Hcp (C1) (1400m)",
+          "start_time_aedt": "15:35",
+          "selection": "Honest Doll (#4, barrier 5, Juliet Partridge)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "scratched",
+            "recorded_at": "2026-12-14T20:45:33+11:00"
+          }
+        },
+        {
+          "event": "Orange (NSW) – Race 5, Kennards Hire Orange (Bm82) (1400m)",
+          "start_time_aedt": "16:30",
+          "selection": "Sooo Crazy (#7, barrier 5, Damon Budler)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-14T20:45:38+11:00"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "selections": [
+        {
+          "event": "Nowra (NSW) – Race 1, Bomaderry Bowling Club Showcase Hcp (C1) (1000m)",
+          "start_time_aedt": "13:15",
+          "selection": "Our Lady Peace (#4, barrier 2, Alysha Collett)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-14T20:45:05+11:00"
+          }
+        },
+        {
+          "event": "Nowra (NSW) – Race 3, The Nowra Jeweller Showcase Hcp (C2) (1600m)",
+          "start_time_aedt": "14:25",
+          "selection": "Maremoto (#3, barrier 7, Coriah Keatings)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-14T20:45:10+11:00"
+          }
+        },
+        {
+          "event": "Sunshine Coast (QLD) – Race 4, Freudenberg Plate (C3) (1200m)",
+          "start_time_aedt": "15:44",
+          "selection": "Tasman Bay (#6, barrier 4, Anthony Allen)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-14T20:45:15+11:00"
+          }
+        },
+        {
+          "event": "Sunshine Coast (QLD) – Race 5, True Blue Christeyns (Bm60) (1000m)",
+          "start_time_aedt": "16:27",
+          "selection": "Wax On Wax Off (#6, barrier 1, Jai Williams)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-14T20:45:21+11:00"
+          }
+        },
+        {
+          "event": "Geraldton (WA) – Race 6, Midwest Fire & Safety Supplies Hcp (C2) (1200m)",
+          "start_time_aedt": "19:28",
+          "selection": "Violent (#7, barrier 6, Austin Galati)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-14T20:45:27+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "selections": [
