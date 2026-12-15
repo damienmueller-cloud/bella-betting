@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-14T22:19:26+11:00",
+  "generated_at": "2026-12-15T20:47:13+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-15",
+      "selections": [
+        {
+          "event": "Terang (VIC) – Race 6, Lee Contracting (Bm56) (1600m)",
+          "start_time_aedt": "16:00",
+          "selection": "Girt By Sea (#6, barrier 10, Nadia Daniels)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-15T20:47:08+11:00"
+          }
+        },
+        {
+          "event": "Scone (NSW) – Race 7, Magic Millions (Bm66) (1000m)",
+          "start_time_aedt": "17:30",
+          "selection": "Del Lirenza (#10, barrier 11, Clayton Gallagher)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-15T20:47:13+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "selections": [
