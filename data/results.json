@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-15T22:27:50+11:00",
+  "generated_at": "2026-12-16T20:44:23+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-16",
+      "selections": [
+        {
+          "event": "Ipswich (QLD) – Race 4, Barrier Reef Pool (Bm65) (1700m)",
+          "start_time_aedt": "16:26",
+          "selection": "Dual Mastery (#7, barrier 1, Taylor Marshall)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-16T20:44:12+11:00"
+          }
+        },
+        {
+          "event": "Ascot (WA) – Race 1, Choices by Dallimores (Rs0ly) (1000m)",
+          "start_time_aedt": "16:34",
+          "selection": "Hansadios (#2, barrier 8, Giaan O'Donnell)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-16T20:44:18+11:00",
+            "settled_odds": 2.9
+          }
+        },
+        {
+          "event": "Ipswich (QLD) – Race 6, Caroma - Made For Life Hcp (60) (1350m)",
+          "start_time_aedt": "17:36",
+          "selection": "Enterprise Giselle (#1, barrier 6, Ben E Thompson)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "scratched",
+            "recorded_at": "2026-12-16T20:44:23+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "selections": [
