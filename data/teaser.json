@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-17T20:51:09+11:00",
+  "generated_at": "2026-12-17T22:20:29+11:00",
   "days": [
+    {
+      "date": "2026-12-18",
+      "racing_selections": 8,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Canterbury (NSW)",
+        "Cranbourne (VIC)",
+        "Devonport Synthetic (TAS)",
+        "Gold Coast (QLD)",
+        "Goulburn (NSW)",
+        "Lismore (NSW)"
+      ],
+      "generated_at": "2026-12-17T21:20:20+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 8
+    },
     {
       "date": "2026-12-17",
       "racing_selections": 5,
@@ -421,20 +439,6 @@
         "Scone (NSW)"
       ],
       "generated_at": "2026-11-16T21:21:35+10:00",
-      "results_recorded": 2,
-      "top_rated": 0,
-      "best_of_day": 2
-    },
-    {
-      "date": "2026-11-16",
-      "racing_selections": 2,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Goulburn (NSW)",
-        "Wangaratta (VIC)"
-      ],
-      "generated_at": "2026-11-15T21:22:20+10:00",
       "results_recorded": 2,
       "top_rated": 0,
       "best_of_day": 2
