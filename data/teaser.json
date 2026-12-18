@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T22:25:57+11:00",
+  "generated_at": "2026-12-19T08:21:31+11:00",
   "days": [
     {
       "date": "2026-12-19",
-      "racing_selections": 9,
+      "racing_selections": 8,
       "roughies": 0,
       "sport_selections": 0,
       "meetings": [
@@ -17,7 +17,7 @@
       "generated_at": "2026-12-18T21:25:49+10:00",
       "results_recorded": 0,
       "top_rated": 0,
-      "best_of_day": 9
+      "best_of_day": 8
     },
     {
       "date": "2026-12-18",
