@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-18T08:26:22+11:00",
+  "generated_at": "2026-12-18T20:48:04+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-18",
+      "selections": [
+        {
+          "event": "Devonport Synthetic (TAS) – Race 1, Mick Sims Memorial (Bm76) (1009m)",
+          "start_time_aedt": "13:21",
+          "selection": "Gladding (#5, barrier 4, Kelvin Sanderson)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-18T20:47:45+11:00"
+          }
+        },
+        {
+          "event": "Goulburn (NSW) – Race 5, Douglass Blinds & Security Screens Country Boosted (Bm58) (1100m)",
+          "start_time_aedt": "16:00",
+          "selection": "Bold Conquer (#5, barrier 4, Hannah Williams)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-18T20:47:50+11:00"
+          }
+        },
+        {
+          "event": "Lismore (NSW) – Race 7, Lismore Floor Coverings Country Boosted Hcp (C3) (1110m)",
+          "start_time_aedt": "16:54",
+          "selection": "Immortal Storm (#3, barrier 3, Ben Looker)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-18T20:47:55+11:00"
+          }
+        },
+        {
+          "event": "Cranbourne (VIC) – Race 1, Ladbrokes Switch Mdn Plate (1000m)",
+          "start_time_aedt": "17:45",
+          "selection": "Causeway Kid (#2, barrier 1, Ben Melham)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-18T20:48:00+11:00",
+            "settled_odds": 2.3
+          }
+        },
+        {
+          "event": "Canterbury (NSW) – Race 2, DrinkWise Mdn Plate (1100m)",
+          "start_time_aedt": "18:30",
+          "selection": "Written Doll (#3, barrier 2, Nash Rawiller)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-18T20:48:04+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "selections": [
@@ -44,6 +100,16 @@
           "result": {
             "outcome": "lost",
             "recorded_at": "2026-12-17T20:51:09+11:00"
+          }
+        },
+        {
+          "event": "Pinjarra (WA) – Race 6, $$100,000 Boxing Day Dash 26 Dec Hcp (C1) (1600m)",
+          "start_time_aedt": "20:31",
+          "selection": "Table Talk (#8, barrier 10, Holly Nottle)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-18T20:47:40+11:00"
           }
         }
       ]
