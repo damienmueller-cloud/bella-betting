@@ -1,7 +1,94 @@
 {
-  "generated_at": "2026-12-19T08:21:31+11:00",
+  "generated_at": "2026-12-19T20:50:55+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-19",
+      "selections": [
+        {
+          "event": "Sandown Hillside (VIC) – Race 3, Evergreen Turf (Bm84) (1800m)",
+          "start_time_aedt": "13:25",
+          "selection": "No Fuss (#7, barrier 11, John Allen)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-19T20:50:20+11:00",
+            "settled_odds": 3.4
+          }
+        },
+        {
+          "event": "Murray Bridge (SA) – Race 3, The Murray Bridge Hotel (Bm66) (1200m)",
+          "start_time_aedt": "14:47",
+          "selection": "Gamadale Paddy (#2, barrier 2, Cian Macredmond)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-19T20:50:25+11:00",
+            "settled_odds": 3.2
+          }
+        },
+        {
+          "event": "Randwick (NSW) – Race 7, Alm On-Premise (Bm72) (1600m)",
+          "start_time_aedt": "16:05",
+          "selection": "Sur Nova Centauri (#9, barrier 4, Regan Bayliss)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-19T20:50:30+11:00"
+          }
+        },
+        {
+          "event": "Sandown Hillside (VIC) – Race 8, Magic Millions Vic 3yo & 4yo Classic (1300m)",
+          "start_time_aedt": "16:25",
+          "selection": "Aston (#7, barrier 3, Harry Coffey)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "placed",
+            "recorded_at": "2026-12-19T20:50:35+11:00"
+          }
+        },
+        {
+          "event": "Randwick (NSW) – Race 8, Myplates (Bm94) (1100m)",
+          "start_time_aedt": "16:45",
+          "selection": "Compensation (#4, barrier 3, Tommy Berry)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-19T20:50:40+11:00"
+          }
+        },
+        {
+          "event": "Ascot (WA) – Race 4, Baldivis Vets Hospital Westspeed Platinum Stakes (1200m)",
+          "start_time_aedt": "16:51",
+          "selection": "That Is Justice (#9, barrier 4, William Pike)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-19T20:50:45+11:00"
+          }
+        },
+        {
+          "event": "Eagle Farm (QLD) – Race 10, Seasons Greetings From BRC Hcp (1800m)",
+          "start_time_aedt": "18:45",
+          "selection": "Livalittle (#6, barrier 12, Bella Youngberry)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-19T20:50:50+11:00"
+          }
+        },
+        {
+          "event": "Narrogin (WA) – Race 5, TABtouch Supports Narrogin Racing (Bm52+) (1100m)",
+          "start_time_aedt": "19:01",
+          "selection": "Good Vibes (#3, barrier 1, Rocky Cheung)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-19T20:50:55+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "selections": [
