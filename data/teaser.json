@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-19T20:50:55+11:00",
+  "generated_at": "2026-12-19T22:27:17+11:00",
   "days": [
+    {
+      "date": "2026-12-20",
+      "racing_selections": 8,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Bunbury (WA)",
+        "Cairns (QLD)",
+        "Moe (VIC)",
+        "Taree (NSW)"
+      ],
+      "generated_at": "2026-12-19T21:27:17+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 8
+    },
     {
       "date": "2026-12-19",
       "racing_selections": 8,
@@ -430,22 +446,6 @@
       "results_recorded": 5,
       "top_rated": 0,
       "best_of_day": 5
-    },
-    {
-      "date": "2026-11-18",
-      "racing_selections": 8,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Belmont (WA)",
-        "Doomben (QLD)",
-        "Gawler (SA)",
-        "Warwick Farm (NSW)"
-      ],
-      "generated_at": "2026-11-17T21:19:45+10:00",
-      "results_recorded": 8,
-      "top_rated": 0,
-      "best_of_day": 8
     }
   ]
 }
