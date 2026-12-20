@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-20T20:45:56+11:00",
+  "generated_at": "2026-12-20T22:17:36+11:00",
   "days": [
+    {
+      "date": "2026-12-21",
+      "racing_selections": 5,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Tamworth (NSW)"
+      ],
+      "generated_at": "2026-12-20T21:17:32+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 5
+    },
     {
       "date": "2026-12-20",
       "racing_selections": 8,
@@ -430,22 +443,6 @@
       "results_recorded": 7,
       "top_rated": 0,
       "best_of_day": 7
-    },
-    {
-      "date": "2026-11-19",
-      "racing_selections": 5,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Mackay (QLD)",
-        "Mornington (VIC)",
-        "Narrogin (WA)",
-        "Newcastle (NSW)"
-      ],
-      "generated_at": "2026-11-18T21:22:47+10:00",
-      "results_recorded": 5,
-      "top_rated": 0,
-      "best_of_day": 5
     }
   ]
 }
