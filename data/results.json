@@ -1,7 +1,92 @@
 {
-  "generated_at": "2026-12-20T08:26:57+11:00",
+  "generated_at": "2026-12-20T20:45:56+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-20",
+      "selections": [
+        {
+          "event": "Cairns (QLD) – Race 1, Ladbrokes SRM Place Extra Multi Hcp (950m)",
+          "start_time_aedt": "13:59",
+          "selection": "Alberta Bound (#2, barrier 1, Ryan Wiggins)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-20T20:45:43+11:00"
+          }
+        },
+        {
+          "event": "Moe (VIC) – Race 4, Maccas Gippsland Kids Day Out (Bm62) (1000m)",
+          "start_time_aedt": "15:05",
+          "selection": "Profumo (#4, barrier 2, Nadia Daniels)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-20T20:45:45+11:00"
+          }
+        },
+        {
+          "event": "Cairns (QLD) – Race 4, Great Northern Brewing Co. Hcp (1450m)",
+          "start_time_aedt": "15:44",
+          "selection": "Sand 'n' Power (#4, barrier 3, Denicious Smith)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-20T20:45:47+11:00"
+          }
+        },
+        {
+          "event": "Bunbury (WA) – Race 1, Country Comfort Perth Racy Weekend Package Mdn (1675m)",
+          "start_time_aedt": "16:27",
+          "selection": "Bazaactly (#3, barrier 1, Holly Nottle)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-20T20:45:48+11:00"
+          }
+        },
+        {
+          "event": "Cairns (QLD) – Race 6, Become A Cairns Jockey Club Member Now (Bm60) (1250m)",
+          "start_time_aedt": "16:54",
+          "selection": "Kirkall (#2, barrier 1, Ivo Fry)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-20T20:45:50+11:00"
+          }
+        },
+        {
+          "event": "Taree (NSW) – Race 7, Eggins Comfort Coaches (Bm66) (1262m)",
+          "start_time_aedt": "17:20",
+          "selection": "Fancy Shoulder (#6, barrier 3, Liberty Smyth)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-20T20:45:52+11:00"
+          }
+        },
+        {
+          "event": "Moe (VIC) – Race 8, Ladbrokes Mega Multi (Bm62) (1200m)",
+          "start_time_aedt": "17:25",
+          "selection": "Cherry Hills (#11, barrier 2, Bailey Kinninmont)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "placed",
+            "recorded_at": "2026-12-20T20:45:54+11:00"
+          }
+        },
+        {
+          "event": "Bunbury (WA) – Race 3, Kyal Iveson's 30th Birthday Mdn (1400m)",
+          "start_time_aedt": "17:35",
+          "selection": "Sandsational (#2, barrier 4, Troy Turner)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-20T20:45:56+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "selections": [
