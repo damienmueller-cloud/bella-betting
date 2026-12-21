@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-21T08:19:34+11:00",
+  "generated_at": "2026-12-21T20:50:23+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-21",
+      "selections": [
+        {
+          "event": "Tamworth (NSW) – Race 1, Merry Xmas To Trainers And Staff (Bm82) (2100m)",
+          "start_time_aedt": "12:45",
+          "selection": "Disco Prince (#5, barrier 1, Zac Wadick)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-21T20:50:00+11:00"
+          }
+        },
+        {
+          "event": "Tamworth (NSW) – Race 3, Portable Horse Stables (Bm58) (1200m)",
+          "start_time_aedt": "13:50",
+          "selection": "Jeunetos (#4, barrier 7, Ben Looker)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-21T20:50:07+11:00"
+          }
+        },
+        {
+          "event": "Tamworth (NSW) – Race 7, Autosmart Northwest Superstar (Bm82) (1200m)",
+          "start_time_aedt": "16:10",
+          "selection": "News Bound (#5, barrier 10, Grant Buckley)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-21T20:50:12+11:00"
+          }
+        },
+        {
+          "event": "Tamworth (NSW) – Race 8, Tamworth City Toyota Country Music Cup 21st January Hcp (C1) (1000m)",
+          "start_time_aedt": "16:50",
+          "selection": "He'sthechief (#9, barrier 12, Mikayla Weir)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-21T20:50:17+11:00"
+          }
+        },
+        {
+          "event": "Tamworth (NSW) – Race 9, TJC Wishes Members A Merry Christmas Country Boosted Hcp (C2) (1400m)",
+          "start_time_aedt": "17:30",
+          "selection": "Hidden Detail (#5, barrier 15, Juliet Partridge)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-21T20:50:23+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "selections": [
