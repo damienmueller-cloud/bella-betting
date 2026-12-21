@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-21T20:50:23+11:00",
+  "generated_at": "2026-12-21T22:21:16+11:00",
   "days": [
+    {
+      "date": "2026-12-22",
+      "racing_selections": 6,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Mackay (QLD)",
+        "Orange (NSW)",
+        "Wangaratta (VIC)"
+      ],
+      "generated_at": "2026-12-21T21:21:05+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 6
+    },
     {
       "date": "2026-12-21",
       "racing_selections": 5,
@@ -426,23 +441,6 @@
       "results_recorded": 10,
       "top_rated": 0,
       "best_of_day": 10
-    },
-    {
-      "date": "2026-11-20",
-      "racing_selections": 7,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Grafton (NSW)",
-        "Launceston (TAS)",
-        "Orange (NSW)",
-        "Pakenham (VIC)",
-        "Swan Hill (VIC)"
-      ],
-      "generated_at": "2026-11-19T21:25:52+10:00",
-      "results_recorded": 7,
-      "top_rated": 0,
-      "best_of_day": 7
     }
   ]
 }
