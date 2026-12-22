@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-22T20:43:38+11:00",
+  "generated_at": "2026-12-22T22:26:17+11:00",
   "days": [
+    {
+      "date": "2026-12-23",
+      "racing_selections": 10,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Ascot (WA)",
+        "Canterbury (NSW)",
+        "Hobart (TAS)",
+        "Ipswich (QLD)",
+        "Sandown Lakeside (VIC)",
+        "Wangaratta (VIC)"
+      ],
+      "generated_at": "2026-12-22T21:26:11+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 10
+    },
     {
       "date": "2026-12-22",
       "racing_selections": 4,
@@ -421,26 +439,6 @@
       "results_recorded": 8,
       "top_rated": 0,
       "best_of_day": 8
-    },
-    {
-      "date": "2026-11-21",
-      "racing_selections": 10,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Ascot (WA)",
-        "Beaudesert (QLD)",
-        "Cranbourne (VIC)",
-        "Gosford (NSW)",
-        "Kembla Grange (NSW)",
-        "Morphettville (SA)",
-        "Sunshine Coast (QLD)",
-        "Toowoomba (QLD)"
-      ],
-      "generated_at": "2026-11-20T21:19:51+10:00",
-      "results_recorded": 10,
-      "top_rated": 0,
-      "best_of_day": 10
     }
   ]
 }
