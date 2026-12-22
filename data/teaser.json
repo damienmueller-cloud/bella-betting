@@ -1,23 +1,21 @@
 {
-  "generated_at": "2026-12-22T22:26:17+11:00",
+  "generated_at": "2026-12-23T08:23:34+11:00",
   "days": [
     {
       "date": "2026-12-23",
-      "racing_selections": 10,
+      "racing_selections": 6,
       "roughies": 0,
       "sport_selections": 0,
       "meetings": [
         "Ascot (WA)",
         "Canterbury (NSW)",
         "Hobart (TAS)",
-        "Ipswich (QLD)",
-        "Sandown Lakeside (VIC)",
-        "Wangaratta (VIC)"
+        "Sandown Lakeside (VIC)"
       ],
-      "generated_at": "2026-12-22T21:26:11+10:00",
+      "generated_at": "2026-12-23T07:23:25+10:00",
       "results_recorded": 0,
       "top_rated": 0,
-      "best_of_day": 10
+      "best_of_day": 6
     },
     {
       "date": "2026-12-22",
