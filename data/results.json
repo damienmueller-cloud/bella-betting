@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-12-22T08:21:47+11:00",
+  "generated_at": "2026-12-22T20:43:38+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-22",
+      "selections": [
+        {
+          "event": "Orange (NSW) – Race 3, The Oriana Hotel Hcp (C2) Heat Of The Rising Star (1300m)",
+          "start_time_aedt": "15:05",
+          "selection": "Pauline's Dream (#4, barrier 1, Glenn Cahill)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-22T20:43:34+11:00"
+          }
+        },
+        {
+          "event": "Wangaratta (VIC) – Race 7, Winsec Savings & Loans (Bm56) (1300m)",
+          "start_time_aedt": "16:00",
+          "selection": "Regal Banter (#14, barrier 1, Damien Thornton)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "scratched",
+            "recorded_at": "2026-12-22T20:43:35+11:00"
+          }
+        },
+        {
+          "event": "Orange (NSW) – Race 6, Spanline Home Additions (Bm58) (1600m)",
+          "start_time_aedt": "16:50",
+          "selection": "Sidenay (#3, barrier 9, Gabrielle Johnston)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-22T20:43:36+11:00"
+          }
+        },
+        {
+          "event": "Mackay (QLD) – Race 8, Racing Again Sat 2nd Jan (Bm65) (1100m)",
+          "start_time_aedt": "18:20",
+          "selection": "Elegant Venus (#8, barrier 5, Natalea Summers)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-22T20:43:38+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "selections": [
