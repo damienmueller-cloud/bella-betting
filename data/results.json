@@ -1,7 +1,75 @@
 {
-  "generated_at": "2026-12-23T08:23:34+11:00",
+  "generated_at": "2026-12-23T20:48:24+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-23",
+      "selections": [
+        {
+          "event": "Hobart (TAS) – Race 4, Ladbrokes SRM Place Extra Plate (C3) (1380m)",
+          "start_time_aedt": "14:30",
+          "selection": "Kion's Kingdom (#4, barrier 7, Erica Byrne Burke)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-23T20:47:58+11:00",
+            "settled_odds": 3.0
+          }
+        },
+        {
+          "event": "Sandown Lakeside (VIC) – Race 1, Sportsbet Fast Form (Bm66) (1200m)",
+          "start_time_aedt": "15:05",
+          "selection": "My China Plate (#2, barrier 6, Jackson Radley)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-23T20:48:03+11:00"
+          }
+        },
+        {
+          "event": "Canterbury (NSW) – Race 3, Vinnie @ Yarraman Park Mdn Plate (1100m)",
+          "start_time_aedt": "15:30",
+          "selection": "Faldo (#7, barrier 4, Zac Lloyd)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-23T20:48:08+11:00"
+          }
+        },
+        {
+          "event": "Sandown Lakeside (VIC) – Race 4, Thoroughbred Club Of Australia (Bm66) (1200m)",
+          "start_time_aedt": "16:50",
+          "selection": "Barbarino (#1, barrier 7, Jamie Mott)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-23T20:48:13+11:00"
+          }
+        },
+        {
+          "event": "Hobart (TAS) – Race 8, Aviso TAS Insurance Brokers Hcp (1100m)",
+          "start_time_aedt": "16:54",
+          "selection": "Crack The Shutters (#5, barrier 7, Anthony Darmanin)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-23T20:48:18+11:00",
+            "settled_odds": 3.6
+          }
+        },
+        {
+          "event": "Ascot (WA) – Race 2, Glenroy Chaff (Rs0ly) (1100m)",
+          "start_time_aedt": "17:44",
+          "selection": "Juniper (#1, barrier 8, Fred W Kersley)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-23T20:48:24+11:00",
+            "settled_odds": 4.2
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "selections": [
