@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-23T20:48:24+11:00",
+  "generated_at": "2026-12-23T22:18:51+11:00",
   "days": [
+    {
+      "date": "2026-12-24",
+      "racing_selections": 6,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Beaudesert (QLD)",
+        "Wagga (NSW)",
+        "Werribee (VIC)"
+      ],
+      "generated_at": "2026-12-23T21:18:45+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 6
+    },
     {
       "date": "2026-12-23",
       "racing_selections": 6,
@@ -420,23 +435,6 @@
       "results_recorded": 3,
       "top_rated": 0,
       "best_of_day": 3
-    },
-    {
-      "date": "2026-11-22",
-      "racing_selections": 8,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Bunbury (WA)",
-        "Cairns (QLD)",
-        "Canberra (ACT)",
-        "Clare (SA)",
-        "Taree (NSW)"
-      ],
-      "generated_at": "2026-11-21T21:20:25+10:00",
-      "results_recorded": 8,
-      "top_rated": 0,
-      "best_of_day": 8
     }
   ]
 }
