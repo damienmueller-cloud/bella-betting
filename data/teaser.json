@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-24T20:42:55+11:00",
+  "generated_at": "2026-12-24T22:14:24+11:00",
   "days": [
+    {
+      "date": "2026-12-25",
+      "racing_selections": 0,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [],
+      "generated_at": "2026-12-24T21:14:23+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 0
+    },
     {
       "date": "2026-12-24",
       "racing_selections": 6,
@@ -422,19 +433,6 @@
       "results_recorded": 2,
       "top_rated": 0,
       "best_of_day": 2
-    },
-    {
-      "date": "2026-11-23",
-      "racing_selections": 3,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Ballina (NSW)"
-      ],
-      "generated_at": "2026-11-22T21:16:49+10:00",
-      "results_recorded": 3,
-      "top_rated": 0,
-      "best_of_day": 3
     }
   ]
 }
