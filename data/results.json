@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-24T08:17:53+11:00",
+  "generated_at": "2026-12-24T20:42:55+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-24",
+      "selections": [
+        {
+          "event": "Wagga (NSW) – Race 4, Cresco Australia - Heat Of The Wagga Stayers Series (Bm58) (1800m)",
+          "start_time_aedt": "14:50",
+          "selection": "Ozzy The Equaliser (#9, barrier 2, Erin Ellison)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "placed",
+            "recorded_at": "2026-12-24T20:42:27+11:00"
+          }
+        },
+        {
+          "event": "Werribee (VIC) – Race 5, Corio Waste Management Hcp (62) (1010m)",
+          "start_time_aedt": "15:30",
+          "selection": "Long Island Oyster (#4, barrier 1, Damien Thornton)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-24T20:42:32+11:00"
+          }
+        },
+        {
+          "event": "Beaudesert (QLD) – Race 5, TAB (Bm62) (1400m)",
+          "start_time_aedt": "15:45",
+          "selection": "Raising Suspicion (#11, barrier 4, Archie McColm)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-24T20:42:38+11:00"
+          }
+        },
+        {
+          "event": "Werribee (VIC) – Race 6, Picklebet Get Your Pickle On (Bm56) (1621m)",
+          "start_time_aedt": "16:00",
+          "selection": "Sara's Rocket (#4, barrier 6, Changgyun Ma)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "placed",
+            "recorded_at": "2026-12-24T20:42:43+11:00"
+          }
+        },
+        {
+          "event": "Beaudesert (QLD) – Race 7, Happy New Year (Bm62) (1100m)",
+          "start_time_aedt": "16:55",
+          "selection": "Hot Cocoa (#11, barrier 12, Aidan Holt)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-24T20:42:48+11:00"
+          }
+        },
+        {
+          "event": "Werribee (VIC) – Race 8, Roderick Insurance Brokers (Bm56) (1110m)",
+          "start_time_aedt": "17:00",
+          "selection": "Fully Funded (#10, barrier 4, Lachlan Neindorf)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-24T20:42:55+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "selections": [
