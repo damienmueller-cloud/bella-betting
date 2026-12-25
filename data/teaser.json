@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-25T08:19:31+11:00",
+  "generated_at": "2026-12-25T22:22:52+11:00",
   "days": [
+    {
+      "date": "2026-12-26",
+      "racing_selections": 10,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Albany (WA)",
+        "Eagle Farm (QLD)",
+        "Esperance (WA)",
+        "Morphettville (SA)",
+        "Pinjarra (WA)",
+        "Randwick (NSW)",
+        "Sandown (VIC)"
+      ],
+      "generated_at": "2026-12-25T21:22:52+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 10
+    },
     {
       "date": "2026-12-25",
       "racing_selections": 0,
@@ -419,20 +438,6 @@
       "results_recorded": 4,
       "top_rated": 0,
       "best_of_day": 5
-    },
-    {
-      "date": "2026-11-24",
-      "racing_selections": 2,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Ararat (VIC)",
-        "Tamworth (NSW)"
-      ],
-      "generated_at": "2026-11-23T21:25:50+10:00",
-      "results_recorded": 2,
-      "top_rated": 0,
-      "best_of_day": 2
     }
   ]
 }
