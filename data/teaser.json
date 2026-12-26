@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:15:25+11:00",
+  "generated_at": "2026-12-27T08:28:36+11:00",
   "days": [
     {
       "date": "2026-12-27",
@@ -7,12 +7,13 @@
       "roughies": 0,
       "sport_selections": 0,
       "meetings": [
+        "Beaumont Newcastle (NSW)",
         "Geraldton (WA)",
         "Hobart (TAS)",
         "Orange (NSW)",
         "Townsville (QLD)"
       ],
-      "generated_at": "2026-12-26T21:15:20+10:00",
+      "generated_at": "2026-12-27T07:28:28+10:00",
       "results_recorded": 0,
       "top_rated": 0,
       "best_of_day": 8
