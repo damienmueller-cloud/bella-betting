@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:28:36+11:00",
+  "generated_at": "2026-12-27T08:31:44+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
     {
@@ -86,6 +86,16 @@
             "outcome": "won",
             "recorded_at": "2026-12-26T20:44:17+11:00",
             "settled_odds": 2.9
+          }
+        },
+        {
+          "event": "Pinjarra (WA) – Race 8, Integra Insurance Brokers Mandurah Cup 2 Jan Hcp (C5) (1600m)",
+          "start_time_aedt": "20:40",
+          "selection": "Belvedere Rock (#5, barrier 4, Tara Atherden)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-27T08:31:44+11:00"
           }
         }
       ]
