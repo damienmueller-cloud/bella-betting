@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-26T08:20:53+11:00",
+  "generated_at": "2026-12-26T20:44:18+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-26",
+      "selections": [
+        {
+          "event": "Randwick (NSW) – Race 5, Grant Burge (Bm88) (2000m)",
+          "start_time_aedt": "14:55",
+          "selection": "Liberty Park (#4, barrier 1, Dylan Gibbons)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-26T20:43:40+11:00"
+          }
+        },
+        {
+          "event": "Sandown (VIC) – Race 6, Sportsbet Christmas Stakes (1200m)",
+          "start_time_aedt": "15:10",
+          "selection": "Sunshineinmypocket (#4, barrier 2, Billy Egan)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-26T20:43:46+11:00",
+            "settled_odds": 2.1
+          }
+        },
+        {
+          "event": "Morphettville (SA) – Race 5, Greenway Turf Solutions Hcp (64) (1550m)",
+          "start_time_aedt": "15:22",
+          "selection": "Dazelles (#6, barrier 5, Noel Callow)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-26T20:43:51+11:00"
+          }
+        },
+        {
+          "event": "Sandown (VIC) – Race 9, Vobis Gold Carat (1400m)",
+          "start_time_aedt": "17:05",
+          "selection": "Clevor Trever (#2, barrier 8, Billy Egan)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-26T20:43:55+11:00",
+            "settled_odds": 2.4
+          }
+        },
+        {
+          "event": "Esperance (WA) – Race 3, Bott Fishing Operations Hcp (C2) (1400m)",
+          "start_time_aedt": "17:37",
+          "selection": "Highland Jeuney (#1, barrier 2, Jason Li)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-26T20:44:01+11:00"
+          }
+        },
+        {
+          "event": "Randwick (NSW) – Race 10, TAB (Bm78) (1200m)",
+          "start_time_aedt": "17:55",
+          "selection": "Hello Captain (#2, barrier 1, Zac Lloyd)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-26T20:44:07+11:00"
+          }
+        },
+        {
+          "event": "Morphettville (SA) – Race 9, M&J Chickens Hcp (70) (1250m)",
+          "start_time_aedt": "18:00",
+          "selection": "Bohemian Angel (#7, barrier 7, Noel Callow)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-26T20:44:12+11:00"
+          }
+        },
+        {
+          "event": "Albany (WA) – Race 6, Wellington & Reeves Regional (Bm58+) (1600m)",
+          "start_time_aedt": "18:30",
+          "selection": "Kidding Me (#7, barrier 3, Natasha Faithfull)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-26T20:44:17+11:00",
+            "settled_odds": 2.9
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "selections": [
