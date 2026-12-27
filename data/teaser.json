@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T22:24:08+11:00",
+  "generated_at": "2026-12-28T08:21:33+11:00",
   "days": [
     {
       "date": "2026-12-28",
-      "racing_selections": 7,
+      "racing_selections": 4,
       "roughies": 0,
       "sport_selections": 0,
       "meetings": [
@@ -12,10 +12,10 @@
         "Sapphire Coast (NSW)",
         "Stony Creek (VIC)"
       ],
-      "generated_at": "2026-12-27T21:24:08+10:00",
+      "generated_at": "2026-12-28T07:21:26+10:00",
       "results_recorded": 0,
       "top_rated": 0,
-      "best_of_day": 7
+      "best_of_day": 4
     },
     {
       "date": "2026-12-27",
