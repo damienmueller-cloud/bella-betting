@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-27T08:31:44+11:00",
+  "generated_at": "2026-12-27T20:42:32+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-27",
+      "selections": [
+        {
+          "event": "Townsville (QLD) – Race 1, JLH Racing Hcp (1000m)",
+          "start_time_aedt": "13:39",
+          "selection": "Andless Love (#1, barrier 6, Ben Kennedy)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-27T20:41:56+11:00",
+            "settled_odds": 3.4
+          }
+        },
+        {
+          "event": "Hobart (TAS) – Race 2, Ladbrokes Turn On Flex Multi (Bm72) (1400m)",
+          "start_time_aedt": "13:43",
+          "selection": "Alpine Fury (#3, barrier 2, Daniel Ganderton)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-27T20:42:01+11:00"
+          }
+        },
+        {
+          "event": "Hobart (TAS) – Race 4, Aviso TAS Insurance Brokers Hcp (1000m)",
+          "start_time_aedt": "14:53",
+          "selection": "Artemis Lad (#1, barrier 1, Anthony Darmanin)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-27T20:42:07+11:00",
+            "settled_odds": 2.2
+          }
+        },
+        {
+          "event": "Beaumont Newcastle (NSW) – Race 6, Lucky's Scrap Metals Boxing Day Cup (Bm64) (1350m)",
+          "start_time_aedt": "16:35",
+          "selection": "Newy (#3, barrier 14, William A Stanley)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-27T20:42:11+11:00"
+          }
+        },
+        {
+          "event": "Townsville (QLD) – Race 6, Ladbrokes Flex Your Multi Stays Alive (Bm65) (1000m)",
+          "start_time_aedt": "16:45",
+          "selection": "She's Speedy (#12, barrier 14, Ryan Wiggins)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "placed",
+            "recorded_at": "2026-12-27T20:42:16+11:00"
+          }
+        },
+        {
+          "event": "Orange (NSW) – Race 6, The Ophir Hotel Country Boosted Hcp (C1) (1000m)",
+          "start_time_aedt": "17:00",
+          "selection": "Wild Bombshell (#7, barrier 8, Zoe Hunt)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-27T20:42:21+11:00"
+          }
+        },
+        {
+          "event": "Townsville (QLD) – Race 7, Ladbrokes Switch Hcp (C3) (1200m)",
+          "start_time_aedt": "17:24",
+          "selection": "Grand Voile (#11, barrier 10, Ben Kennedy)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-27T20:42:26+11:00",
+            "settled_odds": 6.0
+          }
+        },
+        {
+          "event": "Geraldton (WA) – Race 7, MDF Services (Bm70+) (1400m)",
+          "start_time_aedt": "19:35",
+          "selection": "Leonardo Da Grey (#9, barrier 7, Madi Derrick)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-27T20:42:32+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "selections": [
