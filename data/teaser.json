@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-27T20:42:32+11:00",
+  "generated_at": "2026-12-27T22:22:01+11:00",
   "days": [
+    {
+      "date": "2026-12-28",
+      "racing_selections": 7,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Bunbury (WA)",
+        "Lismore (NSW)",
+        "Sapphire Coast (NSW)",
+        "Stony Creek (VIC)"
+      ],
+      "generated_at": "2026-12-27T21:22:00+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 7
+    },
     {
       "date": "2026-12-27",
       "racing_selections": 8,
@@ -423,21 +439,6 @@
       "results_recorded": 3,
       "top_rated": 0,
       "best_of_day": 3
-    },
-    {
-      "date": "2026-11-26",
-      "racing_selections": 4,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Hawkesbury (NSW)",
-        "Mornington (VIC)",
-        "Rockhampton (QLD)"
-      ],
-      "generated_at": "2026-11-25T21:18:14+10:00",
-      "results_recorded": 4,
-      "top_rated": 0,
-      "best_of_day": 4
     }
   ]
 }
