@@ -12,7 +12,7 @@
           "tier": "Best of the Day",
           "result": {
             "outcome": "won",
-            "recorded_at": "2026-12-27T20:41:56+11:00",
+            "recorded_at": "2026-12-28T08:24:02+11:00",
             "settled_odds": 3.4
           }
         },
@@ -23,7 +23,7 @@
           "tier": "Best of the Day",
           "result": {
             "outcome": "lost",
-            "recorded_at": "2026-12-27T20:42:01+11:00"
+            "recorded_at": "2026-12-28T08:24:07+11:00"
           }
         },
         {
@@ -33,7 +33,7 @@
           "tier": "Best of the Day",
           "result": {
             "outcome": "won",
-            "recorded_at": "2026-12-27T20:42:07+11:00",
+            "recorded_at": "2026-12-28T08:24:12+11:00",
             "settled_odds": 2.2
           }
         },
@@ -44,7 +44,7 @@
           "tier": "Best of the Day",
           "result": {
             "outcome": "lost",
-            "recorded_at": "2026-12-27T20:42:11+11:00"
+            "recorded_at": "2026-12-28T08:24:17+11:00"
           }
         },
         {
@@ -54,7 +54,8 @@
           "tier": "Best of the Day",
           "result": {
             "outcome": "placed",
-            "recorded_at": "2026-12-27T20:42:16+11:00"
+            "recorded_at": "2026-12-28T08:24:23+11:00",
+            "settled_odds": 2.15
           }
         },
         {
@@ -64,7 +65,7 @@
           "tier": "Best of the Day",
           "result": {
             "outcome": "lost",
-            "recorded_at": "2026-12-27T20:42:21+11:00"
+            "recorded_at": "2026-12-28T08:24:27+11:00"
           }
         },
         {
@@ -74,7 +75,7 @@
           "tier": "Best of the Day",
           "result": {
             "outcome": "won",
-            "recorded_at": "2026-12-27T20:42:26+11:00",
+            "recorded_at": "2026-12-28T08:24:33+11:00",
             "settled_odds": 6.0
           }
         },
@@ -85,7 +86,7 @@
           "tier": "Best of the Day",
           "result": {
             "outcome": "lost",
-            "recorded_at": "2026-12-27T20:42:32+11:00"
+            "recorded_at": "2026-12-28T08:24:38+11:00"
           }
         }
       ]
