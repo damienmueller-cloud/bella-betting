@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-28T20:44:46+11:00",
+  "generated_at": "2026-12-28T22:24:11+11:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "racing_selections": 3,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Corowa (NSW)",
+        "Gosford (NSW)"
+      ],
+      "generated_at": "2026-12-28T21:24:06+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 3
+    },
     {
       "date": "2026-12-28",
       "racing_selections": 4,
@@ -421,21 +435,6 @@
         "Toowoomba (QLD)"
       ],
       "generated_at": "2026-11-27T21:57:22+10:30",
-      "results_recorded": 3,
-      "top_rated": 0,
-      "best_of_day": 3
-    },
-    {
-      "date": "2026-11-27",
-      "racing_selections": 3,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Canterbury (NSW)",
-        "Pakenham (VIC)",
-        "Queanbeyan (NSW)"
-      ],
-      "generated_at": "2026-11-26T21:58:18+10:30",
       "results_recorded": 3,
       "top_rated": 0,
       "best_of_day": 3
