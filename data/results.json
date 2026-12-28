@@ -1,7 +1,52 @@
 {
-  "generated_at": "2026-12-28T08:21:33+11:00",
+  "generated_at": "2026-12-28T20:44:46+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-28",
+      "selections": [
+        {
+          "event": "Stony Creek (VIC) – Race 7, Southern Septics (Bm56) (1100m)",
+          "start_time_aedt": "16:40",
+          "selection": "She's Loaded (#5, barrier 3, Brad Rawiller)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-28T20:44:32+11:00"
+          }
+        },
+        {
+          "event": "Lismore (NSW) – Race 6, CMT Equipment & Calibrations (Bm58) (1200m)",
+          "start_time_aedt": "16:45",
+          "selection": "Subsiding (#12, barrier 5, Andrew Mallyon)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-28T20:44:37+11:00"
+          }
+        },
+        {
+          "event": "Sapphire Coast (NSW) – Race 7, Empire Projects Group (Bm58) (1600m)",
+          "start_time_aedt": "17:10",
+          "selection": "Rockabye Roxy (#5, barrier 2, Brodie Loy)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-28T20:44:41+11:00"
+          }
+        },
+        {
+          "event": "Bunbury (WA) – Race 7, Real Punters Play Here TABtouch (Bm54+) (2231m)",
+          "start_time_aedt": "20:21",
+          "selection": "Arizona Sky (#2, barrier 9, Fred W Kersley)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-28T20:44:46+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "selections": [
