@@ -1,7 +1,33 @@
 {
-  "generated_at": "2026-12-29T08:22:39+11:00",
+  "generated_at": "2026-12-29T20:44:15+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-29",
+      "selections": [
+        {
+          "event": "Corowa (NSW) – Race 1, Campbells Wines, Rutherglen Country Boosted Hcp (C2) (1000m)",
+          "start_time_aedt": "11:10",
+          "selection": "Our Lady Peace (#3, barrier 2, Ms Emma Ly)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-29T20:44:09+11:00"
+          }
+        },
+        {
+          "event": "Gosford (NSW) – Race 4, Narara Plumbing Services Malcolm Cusick Stakes Hcp (C4) (1200m)",
+          "start_time_aedt": "15:05",
+          "selection": "National News (#8, barrier 6, Keagan Latham)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-29T20:44:15+11:00",
+            "settled_odds": 2.15
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "selections": [
