@@ -1,7 +1,72 @@
 {
-  "generated_at": "2026-12-30T08:20:45+11:00",
+  "generated_at": "2026-12-30T20:46:24+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-30",
+      "selections": [
+        {
+          "event": "Canberra (ACT) – Race 1, TAB One Pool (Bm65) (2000m)",
+          "start_time_aedt": "13:08",
+          "selection": "Miss Defy (#8, barrier 6, Jean Van Overmeire)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-30T20:45:59+11:00"
+          }
+        },
+        {
+          "event": "Coffs Harbour (NSW) – Race 4, CHRC Members Summer Cup (Bm82) (1200m)",
+          "start_time_aedt": "15:10",
+          "selection": "Fasvara (#5, barrier 2, Jose Severo)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-30T20:46:05+11:00"
+          }
+        },
+        {
+          "event": "Canberra (ACT) – Race 5, NVS Paving & Landscaping Plate (C1) (1600m)",
+          "start_time_aedt": "15:31",
+          "selection": "Fly The Wind (#10, barrier 3, Andrew Calder)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-30T20:46:10+11:00"
+          }
+        },
+        {
+          "event": "Canberra (ACT) – Race 7, TAB Federal Hcp (1300m)",
+          "start_time_aedt": "16:41",
+          "selection": "Lightning Speed (#11, barrier 12, Jean Van Overmeire)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "placed",
+            "recorded_at": "2026-12-30T20:46:15+11:00"
+          }
+        },
+        {
+          "event": "Ipswich (QLD) – Race 7, Allclass Kubota (Bm70) (1680m)",
+          "start_time_aedt": "17:09",
+          "selection": "Swanfels (#12, barrier 9, Daniel Moor)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "scratched",
+            "recorded_at": "2026-12-30T20:46:19+11:00"
+          }
+        },
+        {
+          "event": "Pinjarra (WA) – Race 3, Samantha Ellis & Maureen Axon Memorial Hcp (C1) (1400m)",
+          "start_time_aedt": "17:53",
+          "selection": "Cryptomania (#2, barrier 2, William Pike)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-30T20:46:24+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "selections": [
