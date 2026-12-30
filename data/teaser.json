@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-12-30T20:46:24+11:00",
+  "generated_at": "2026-12-30T22:20:54+11:00",
   "days": [
+    {
+      "date": "2026-12-31",
+      "racing_selections": 5,
+      "roughies": 0,
+      "sport_selections": 0,
+      "meetings": [
+        "Flemington (VIC)",
+        "Gosford (NSW)",
+        "Nowra (NSW)"
+      ],
+      "generated_at": "2026-12-30T21:20:50+10:00",
+      "results_recorded": 0,
+      "top_rated": 0,
+      "best_of_day": 5
+    },
     {
       "date": "2026-12-30",
       "racing_selections": 6,
@@ -422,20 +437,6 @@
         "Tamworth (NSW)"
       ],
       "generated_at": "2026-11-29T21:55:02+10:30",
-      "results_recorded": 3,
-      "top_rated": 0,
-      "best_of_day": 3
-    },
-    {
-      "date": "2026-11-29",
-      "racing_selections": 3,
-      "roughies": 0,
-      "sport_selections": 0,
-      "meetings": [
-        "Bunbury (WA)",
-        "Hobart (TAS)"
-      ],
-      "generated_at": "2026-11-28T21:50:15+10:30",
       "results_recorded": 3,
       "top_rated": 0,
       "best_of_day": 3
