@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-31T08:26:34+11:00",
+  "generated_at": "2026-12-31T20:48:00+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2026-12-31",
+      "selections": [
+        {
+          "event": "Nowra (NSW) – Race 2, Henry 'Old Tommy' Pasterfield Memorial (Bm58) (1000m)",
+          "start_time_aedt": "14:30",
+          "selection": "Sweet Rose (#4, barrier 7, Jean Van Overmeire)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-31T20:47:38+11:00"
+          }
+        },
+        {
+          "event": "Flemington (VIC) – Race 1, TAB One Pool (Rs0mw) (1600m)",
+          "start_time_aedt": "16:15",
+          "selection": "Desert Anthem (#3, barrier 13, Jackson Radley)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2026-12-31T20:47:44+11:00",
+            "settled_odds": 6.5
+          }
+        },
+        {
+          "event": "Nowra (NSW) – Race 5, Worrigee Sports (Bm66) (1600m)",
+          "start_time_aedt": "16:19",
+          "selection": "Gunfighter Road (#9, barrier 6, Quayde Krogh)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-31T20:47:50+11:00"
+          }
+        },
+        {
+          "event": "Gosford (NSW) – Race 6, J&H Commercial Services (Bm64) (1200m)",
+          "start_time_aedt": "16:40",
+          "selection": "Cosmic Eagle (#3, barrier 2, Ms Leeshelle Small)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-31T20:47:55+11:00"
+          }
+        },
+        {
+          "event": "Flemington (VIC) – Race 7, NYE Twilight Sprint (Rs0mw) (1000m)",
+          "start_time_aedt": "19:30",
+          "selection": "Tallingas Immortal (#3, barrier 2, Billy Egan)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2026-12-31T20:48:00+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "selections": [
