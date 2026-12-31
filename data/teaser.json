@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T22:23:13+11:00",
+  "generated_at": "2027-01-01T08:20:26+11:00",
   "days": [
     {
       "date": "2027-01-01",
-      "racing_selections": 7,
+      "racing_selections": 6,
       "roughies": 0,
       "sport_selections": 0,
       "meetings": [
@@ -12,10 +12,10 @@
         "Mornington (VIC)",
         "Port Macquarie (NSW)"
       ],
-      "generated_at": "2026-12-31T21:23:07+10:00",
+      "generated_at": "2027-01-01T07:20:21+10:00",
       "results_recorded": 0,
       "top_rated": 0,
-      "best_of_day": 7
+      "best_of_day": 6
     },
     {
       "date": "2026-12-31",
