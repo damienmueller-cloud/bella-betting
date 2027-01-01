@@ -1,7 +1,73 @@
 {
-  "generated_at": "2027-01-01T08:20:26+11:00",
+  "generated_at": "2027-01-01T20:50:46+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2027-01-01",
+      "selections": [
+        {
+          "event": "Burrumbeet (VIC) – Race 3, T.B White & Sons Mdn Plate (1350m)",
+          "start_time_aedt": "14:01",
+          "selection": "Frosted Amber (#5, barrier 2, Neil Farley)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-01T20:50:21+11:00"
+          }
+        },
+        {
+          "event": "Mornington (VIC) – Race 4, Barmah Park Restaurant & Cellar Door (Bm62) (1000m)",
+          "start_time_aedt": "15:00",
+          "selection": "Anyways (#4, barrier 5, Ms Chelsea Thompson)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2027-01-01T20:50:26+11:00",
+            "settled_odds": 3.0
+          }
+        },
+        {
+          "event": "Port Macquarie (NSW) – Race 3, Harelec Remote Area Power Plate (C1) (1815m)",
+          "start_time_aedt": "15:36",
+          "selection": "Prince Of Wants (#5, barrier 6, Daniel Smith)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "scratched",
+            "recorded_at": "2027-01-01T20:50:31+11:00"
+          }
+        },
+        {
+          "event": "Burrumbeet (VIC) – Race 8, Bet365 Position Payout (Bm52) (1000m)",
+          "start_time_aedt": "17:16",
+          "selection": "Monsoon Reins (#11, barrier 6, Jack Hill)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-01T20:50:36+11:00"
+          }
+        },
+        {
+          "event": "Port Macquarie (NSW) – Race 6, Harelec Solar Power Specialists (Bm58) (1110m)",
+          "start_time_aedt": "17:36",
+          "selection": "Blue Dane (#9, barrier 2, Ms Anna Weatherlake)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-01T20:50:41+11:00"
+          }
+        },
+        {
+          "event": "Canterbury (NSW) – Race 7, Kia Canterbury Sprint (1200m)",
+          "start_time_aedt": "18:30",
+          "selection": "Tuned (#2, barrier 5, Zac Lloyd)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-01T20:50:46+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "selections": [
