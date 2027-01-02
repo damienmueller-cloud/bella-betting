@@ -1,7 +1,83 @@
 {
-  "generated_at": "2027-01-02T08:26:05+11:00",
+  "generated_at": "2027-01-02T20:44:31+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
+    {
+      "date": "2027-01-02",
+      "selections": [
+        {
+          "event": "Randwick (NSW) – Race 4, Schweppes (Bm72) (1600m)",
+          "start_time_aedt": "14:20",
+          "selection": "I Love Prague (#13, barrier 4, Regan Bayliss)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-02T20:44:08+11:00"
+          }
+        },
+        {
+          "event": "Geelong (VIC) – Race 5, Avalon Airshow (Bm66) (1700m)",
+          "start_time_aedt": "14:35",
+          "selection": "Dame Of Dubai (#9, barrier 7, Lachlan Neindorf)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-02T20:44:21+11:00"
+          }
+        },
+        {
+          "event": "Mackay (QLD) – Race 2, Palmerbet Price Protect Hcp (1100m)",
+          "start_time_aedt": "14:45",
+          "selection": "Metalcraft (#1, barrier 7, Ryan Wiggins)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "won",
+            "recorded_at": "2027-01-02T20:44:23+11:00",
+            "settled_odds": 1.75
+          }
+        },
+        {
+          "event": "Randwick (NSW) – Race 7, Grant Burge (Bm78) (1500m)",
+          "start_time_aedt": "16:05",
+          "selection": "Kokatahi (#5, barrier 7, Nash Rawiller)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-02T20:44:25+11:00"
+          }
+        },
+        {
+          "event": "Gawler (SA) – Race 7, The Criterion Tavern Hcp (68) (1706m)",
+          "start_time_aedt": "16:37",
+          "selection": "Silent Legacy (#2, barrier 4, Connor Murtagh)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-02T20:44:27+11:00"
+          }
+        },
+        {
+          "event": "Randwick (NSW) – Race 8, First Shinzo Yearlings 2027 (Bm88) (1400m)",
+          "start_time_aedt": "16:45",
+          "selection": "Graffiti Tycoon (#13, barrier 9, Chad Schofield)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-02T20:44:29+11:00"
+          }
+        },
+        {
+          "event": "Mackay (QLD) – Race 6, Safe And Happy New Year From MTC (Bm60) (1300m)",
+          "start_time_aedt": "17:13",
+          "selection": "Moonspell (#4, barrier 3, Ms Nikki Olzard)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-02T20:44:31+11:00"
+          }
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "selections": [
