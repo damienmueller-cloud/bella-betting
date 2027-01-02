@@ -1,5 +1,6 @@
 *.tmp
 .DS_Store
 __pycache__/
-tips/
-cards/
+/tips/
+/cards/
+# Encrypted members cards (2 Jan 2027) are meant to be published; only the private vault folders above are ignored.
