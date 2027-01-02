@@ -2,8 +2,8 @@
 """Bella Betting – daily site updater (no dependencies, Python 3.8+).
 
 MEMBERS-ONLY (since 10 Oct 2026): full cards are NOT published in this public repo any more.
-  * Full cards (with results) are kept privately in ../cards/YYYY-MM-DD.json and uploaded to the members store
-    (Twilio Sync map 'tips' + doc 'tips_index' in service bella-betting-members), served to logged-in members by /member.
+  * Full cards (with results) are kept privately in ../cards/YYYY-MM-DD.json and written ENCRYPTED to site/members-data/
+    (since 2 Jan 2027; was Twilio Sync). members.html decrypts them in the browser with the member's mobile + joined email.
   * The public site only gets data/teaser.json (date, counts, meetings; no selections) and data/results.json
     (settled main selections only, after results are recorded) for the public Results/ROI page.
 
@@ -11,15 +11,16 @@ Usage
   python3 update_tips.py                      # today's (Sydney) ../tips/YYYY-MM-DD.json -> ../cards/, Sync, public teaser/results
   python3 update_tips.py 2026-10-11           # copy a specific date from ../tips/
   python3 update_tips.py path/to/file.json    # copy a specific file (its "date" field names it)
-  python3 update_tips.py --reindex            # only rebuild site/tips/index.json
+  python3 update_tips.py --reindex            # rebuild ../cards/index.json + public data/*.json
+  python3 update_tips.py --sync-all           # reindex, then rewrite every encrypted members file
   python3 update_tips.py result 2026-10-10 "Sheza Alibi" won 1.22
                                               # record a result (won|lost|placed|scratched, settled odds)
 
 Behaviour
   * Validates the JSON (date, selections with required fields).
   * Keeps any results already recorded in the site copy when a card is re-copied.
-  * Rebuilds the manifest {"generated_at", "dates": [newest first], "days": [...]} (uploaded as Sync doc 'tips_index').
-  * Never pushes git; it edits ../cards/, site/data/ and the members store (Sync) only.
+  * Rebuilds the manifest {"generated_at", "dates": [newest first], "days": [...]} (encrypted as members-data/index.json).
+  * Never pushes git; it edits ../cards/, site/data/ and site/members-data/ only. Never contacts Twilio.
 """
 import base64, gzip, json, re, shutil, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime
@@ -189,44 +190,23 @@ def write_public(manifest):
     print(f"public data/teaser.json + data/results.json written ({len(rdays)} day(s) with results)")
 
 
-# ---------- members store (Twilio Sync) ----------
-def _twilio_auth():
-    v = {}
-    for line in TWILIO_ENV.read_text().splitlines():
-        m = re.match(r"^(TWILIO_ACCOUNT_SID|TWILIO_AUTH_TOKEN)=(.*)$", line.strip())
-        if m: v[m.group(1)] = m.group(2).strip().strip("\"'")
-    return v["TWILIO_ACCOUNT_SID"], v["TWILIO_AUTH_TOKEN"]
-
-
-def _tw(method, url, data=None):
-    sid, tok = _twilio_auth()
-    req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None, method=method)
-    req.add_header("Authorization", "Basic " + base64.b64encode(f"{sid}:{tok}".encode()).decode())
+# ---------- members store (encrypted files on the static site, since 2 Jan 2027) ----------
+# Twilio is inactive. Full cards are written encrypted to site/members-data/ and published with the site.
+# A failure here is reported but never stops the run, so the public data and the git publish still happen.
+def members_store_update(manifest):
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return r.status
-    except urllib.error.HTTPError as e:
-        return e.code
+        from members_store import publish as _publish
+        n = _publish(SITE_TIPS, manifest, strip_hidden)
+        print(f"members store updated: encrypted files in site/members-data/ ({len(manifest['dates'])} card(s), {n} member key(s))")
+        return True
+    except Exception as e:
+        print(f"WARN: encrypted members store not updated: {type(e).__name__}: {e}", file=sys.stderr)
+        return False
 
 
 def sync_upload(dates, manifest):
-    """Upload cards (gzip+base64, Sync item limit is 16 KB) and the manifest to the members store."""
-    ss = json.loads(MEMBERS_DEPLOY.read_text())["sync_service_sid"]
-    base = f"https://sync.twilio.com/v1/Services/{ss}"
-    for date in dates:
-        card = strip_hidden(load(SITE_TIPS / f"{date}.json"))  # never upload hidden V4 dropped picks
-        z = base64.b64encode(gzip.compress(json.dumps(card, ensure_ascii=False, separators=(",", ":")).encode())).decode()
-        data = json.dumps({"z": z, "date": date})
-        if len(data) > 15500: die(f"card {date} too large for Sync even compressed ({len(data)} bytes)")
-        st = _tw("POST", f"{base}/Maps/tips/Items/{date}", {"Data": data})
-        if st == 404: st = _tw("POST", f"{base}/Maps/tips/Items", {"Key": date, "Data": data})
-        if st >= 300: die(f"Sync upload of {date} failed: HTTP {st}")
-    data = json.dumps(manifest)
-    st = _tw("POST", f"{base}/Documents/tips_index", {"Data": data})
-    if st == 404: st = _tw("POST", f"{base}/Documents", {"UniqueName": "tips_index", "Data": data})
-    if st >= 300: die(f"Sync upload of tips_index failed: HTTP {st}")
-    if _tw("GET", f"{base}/Documents/tips_index") != 200: die("tips_index not readable after upload")
-    print(f"members store updated: {', '.join(dates)} + tips_index (verified)")
+    """Kept for callers; now writes the encrypted members files instead of Twilio Sync."""
+    return members_store_update(manifest)
 
 
 def copy_card(arg):

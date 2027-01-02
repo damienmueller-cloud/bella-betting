@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T20:44:31+11:00",
+  "generated_at": "2027-01-02T20:51:58+11:00",
   "method": "All main racing selections, 1 unit win stake each; scratchings excluded; only settled selections are listed. tier: Top Rated (passes every method-v2 rule) or Best of the Day (lower-confidence best-value plays, from 23 Oct 2026); cards before 23 Oct count as Top Rated.",
   "days": [
     {
@@ -980,6 +980,26 @@
           "result": {
             "outcome": "lost",
             "recorded_at": "2026-12-18T20:48:04+11:00"
+          }
+        },
+        {
+          "event": "Gold Coast (QLD) – Race 6, Evergreen Turf GC1000 3yo (1000m)",
+          "start_time_aedt": "21:08",
+          "selection": "Queen Olympias (#8, barrier 2, Cejay Graham)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "lost",
+            "recorded_at": "2027-01-02T20:51:57+11:00"
+          }
+        },
+        {
+          "event": "Gold Coast (QLD) – Race 8, City Property Services Plate (C3) (1800m)",
+          "start_time_aedt": "22:08",
+          "selection": "Swing State (#5, barrier 2, Andrew Mallyon)",
+          "tier": "Best of the Day",
+          "result": {
+            "outcome": "scratched",
+            "recorded_at": "2027-01-02T20:51:58+11:00"
           }
         }
       ]

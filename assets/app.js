@@ -525,14 +525,15 @@
     h += '<p class="phone-members">Members can also hear today’s tips by phone: call <a href="tel:+61495040400"><strong>0495 040 400</strong></a>. Not a member? Bella can sign you up free on the call.</p>';
     h += "<p>Membership is free. No card details. 18+ only. Our full record, wins and losses, is public on the <a href=\"results.html\">Results</a> page.</p>" +
       '<p><a class="btn" href="join.html">Join free</a></p>' +
-      '<h3>Already a member? Log in</h3>' + (EMAIL_LOGIN ? emailLoginForm() :
+      '<h3>Already a member?</h3><p><a class="btn" href="members.html' + (qsDate() ? '?date=' + esc(qsDate()) : '') + '">Members: log in to see the tips</a></p>' +
+      '<p class="small muted">Log in with your mobile number and the email you joined with.</p><div hidden>' + (EMAIL_LOGIN ? emailLoginForm() :
       '<form id="login-form" class="login" novalidate>' +
       '<label for="login-mobile">Your mobile number</label><input id="login-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" placeholder="04xx xxx xxx" required>' +
       '<input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">' +
       '<div id="login-code-row" hidden><label for="login-code">6-digit code we texted you</label><input id="login-code" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="10"></div>' +
       '<p><button class="btn" type="submit" id="login-btn">Text me a code</button></p>' +
       '<p id="login-msg" class="small" role="status" aria-live="polite"></p></form>' +
-      '<p class="small muted">We text a one-time code to your member mobile. You stay logged in on this device for 30 days. <a href="#" id="use-email">Log in with your email instead</a>.</p>') + '</section>';
+      '<p class="small muted">We text a one-time code to your member mobile. You stay logged in on this device for 30 days. <a href="#" id="use-email">Log in with your email instead</a>.</p>') + '</div></section>';
     root.innerHTML = h;
     if (meta) meta.textContent = t ? fmtDate(t.date) + ". Log in to see the selections." : "";
     if (EMAIL_LOGIN) return bindEmailLogin();
